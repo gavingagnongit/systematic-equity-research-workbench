@@ -1,0 +1,13 @@
+{
+  "name": "systematic-equity-research-workbench",
+  "version": "2.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node showcase/build-portable.mjs",
+    "test": "node --test"
+  }
+}

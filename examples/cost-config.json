@@ -1,0 +1,48 @@
+{
+  "classification": "synthetic",
+  "schemaVersion": 1,
+  "engineVersion": "2.1.0",
+  "marketConfig": {
+    "seed": 86117,
+    "scenario": "mixed",
+    "sessions": 1305,
+    "symbolCount": 96,
+    "driftScale": 1,
+    "volatilityScale": 1,
+    "correlationScale": 1,
+    "startSession": 0,
+    "generator": "multifactor-v2"
+  },
+  "a": {
+    "strategy": "V1",
+    "capital": 1000000,
+    "slots": 10,
+    "maxEntries": 2,
+    "allocation": 0.1,
+    "hold": 5,
+    "slippageBps": 5,
+    "commissionBps": 0,
+    "weights": [
+      0.45,
+      0.2,
+      0.2,
+      0.15
+    ]
+  },
+  "b": {
+    "strategy": "V1",
+    "capital": 1000000,
+    "slots": 10,
+    "maxEntries": 2,
+    "allocation": 0.1,
+    "hold": 5,
+    "slippageBps": 50,
+    "commissionBps": 0,
+    "weights": [
+      0.45,
+      0.2,
+      0.2,
+      0.15
+    ]
+  }
+}

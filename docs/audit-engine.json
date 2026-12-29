@@ -1,0 +1,1685 @@
+{
+  "classification": "synthetic",
+  "engineVersion": "2.1.0",
+  "audit": "Independent cash, shares and marks reconstructed from synthetic OHLC and fills. No historical data.",
+  "ordinary": {
+    "counts": {
+      "runs": 60,
+      "marks": 15600,
+      "trades": 2389
+    },
+    "maximumAbsoluteResidual": {
+      "cash": 2.3283064365386963e-10,
+      "nav": 2.3283064365386963e-10,
+      "shares": 7.275957614183426e-12,
+      "pnl": 5.275069270282984e-10,
+      "cost": 1.0186340659856796e-10,
+      "compound": 1.1641532182693481e-10,
+      "exposure": 2.7755575615628914e-16,
+      "largestWeight": 2.7755575615628914e-16,
+      "concentration": 3.3306690738754696e-16
+    }
+  },
+  "combined": {
+    "counts": {
+      "runs": 74,
+      "marks": 24679,
+      "trades": 8507
+    },
+    "maximumAbsoluteResidual": {
+      "cash": 3.259629011154175e-9,
+      "nav": 3.958120942115784e-9,
+      "shares": 3.2741809263825417e-11,
+      "pnl": 3.259629011154175e-9,
+      "cost": 1.0186340659856796e-10,
+      "compound": 1.1641532182693481e-8,
+      "exposure": 3.3306690738754696e-16,
+      "largestWeight": 2.7755575615628914e-16,
+      "concentration": 3.3306690738754696e-16
+    }
+  },
+  "guided": [
+    {
+      "id": "interaction",
+      "config": {
+        "classification": "synthetic",
+        "schemaVersion": 1,
+        "engineVersion": "2.1.0",
+        "marketConfig": {
+          "seed": 86117,
+          "scenario": "mixed",
+          "sessions": 1305,
+          "symbolCount": 96,
+          "driftScale": 1,
+          "volatilityScale": 1,
+          "correlationScale": 1,
+          "startSession": 0,
+          "generator": "multifactor-v2"
+        },
+        "a": {
+          "strategy": "V1",
+          "capital": 1000000,
+          "slots": 10,
+          "maxEntries": 2,
+          "allocation": 0.1,
+          "hold": 5,
+          "slippageBps": 5,
+          "commissionBps": 0,
+          "weights": [
+            0.45,
+            0.2,
+            0.2,
+            0.15
+          ]
+        },
+        "b": {
+          "strategy": "V2",
+          "capital": 1000000,
+          "slots": 10,
+          "maxEntries": 2,
+          "allocation": 0.1,
+          "hold": 5,
+          "slippageBps": 5,
+          "commissionBps": 0,
+          "weights": [
+            0.45,
+            0.2,
+            0.2,
+            0.15
+          ]
+        }
+      },
+      "summary": [
+        {
+          "strategy": "V1",
+          "totalReturn": 0.9254920924170327,
+          "cagr": 0.13994785702554768,
+          "maxDrawdown": -0.09352674155061125,
+          "drawdownDuration": 231,
+          "trackingError": 0.15532696552332056,
+          "beta": 0.2811995918210489,
+          "correlation": 0.5277786802316536,
+          "volatility": 0.09743143507638098,
+          "sharpe": 1.347474581377426,
+          "sortino": 2.081397225431887,
+          "calmar": 1.4963405621248551,
+          "exposure": 0.36379840150214976,
+          "days": 1305,
+          "benchmarkReturn": 1.1082785606784116,
+          "trade": {
+            "count": 1186,
+            "expectancy": 0.005735396225580273,
+            "profitFactor": 1.356614394809552,
+            "winRate": 0.5480607082630692,
+            "concentration": 0.2810465405101494
+          },
+          "cost": 156587.99957709166,
+          "maxWeight": 0.12228649500439746,
+          "breakEvenBps": 33.59493132723768
+        },
+        {
+          "strategy": "V2",
+          "totalReturn": 0.9254920924170327,
+          "cagr": 0.13994785702554768,
+          "maxDrawdown": -0.09352674155061125,
+          "drawdownDuration": 231,
+          "trackingError": 0.15532696552332056,
+          "beta": 0.281199591821049,
+          "correlation": 0.527778680231654,
+          "volatility": 0.09743143507638095,
+          "sharpe": 1.347474581377426,
+          "sortino": 2.0813972254318864,
+          "calmar": 1.4963405621248551,
+          "exposure": 0.36379840150214976,
+          "days": 1305,
+          "benchmarkReturn": 1.1082785606784116,
+          "trade": {
+            "count": 1186,
+            "expectancy": 0.005735396225580269,
+            "profitFactor": 1.356614394809552,
+            "winRate": 0.5480607082630692,
+            "concentration": 0.2810465405101494
+          },
+          "cost": 156587.99957709166,
+          "maxWeight": 0.12228649500439746,
+          "breakEvenBps": 33.59493132723768
+        }
+      ],
+      "findings": {
+        "deltas": {
+          "totalReturn": 0,
+          "sharpe": 0,
+          "sortino": -4.440892098500626e-16,
+          "maxDrawdown": 0,
+          "exposure": 0,
+          "cost": 0,
+          "trades": 0
+        },
+        "identicalWealth": true,
+        "trailing": {
+          "a": {
+            "lastEntry": "2024-07-04",
+            "sessions": 128,
+            "riskOff": 128,
+            "noCandidates": 47,
+            "allowedCandidates": 0,
+            "selected": 0,
+            "activeBlocked": 0,
+            "horizonBlocked": 0,
+            "capacityBlocked": 0,
+            "cashBlocked": 0,
+            "endingPositions": 0
+          },
+          "b": {
+            "lastEntry": "2024-07-04",
+            "sessions": 128,
+            "riskOff": 128,
+            "noCandidates": 47,
+            "allowedCandidates": 0,
+            "selected": 0,
+            "activeBlocked": 0,
+            "horizonBlocked": 0,
+            "capacityBlocked": 0,
+            "cashBlocked": 0,
+            "endingPositions": 0
+          }
+        },
+        "messages": [
+          {
+            "label": "Returns",
+            "text": "A 92.55%, B 92.55% (equal). The common SMI returned 110.83%."
+          },
+          {
+            "label": "Risk",
+            "text": "Sharpe A 1.35, B 1.35 (equal). Sortino A 2.08, B 2.08. Maximum drawdown A -9.35%, B -9.35% (equal; closer to zero means a shallower loss)."
+          },
+          {
+            "label": "Activity and capital",
+            "text": "A 1,186 and B 1,186 closed trades; mean invested shares of NAV 36.38% and 36.38% (equal). A had 523 no-signal and 550 no-fill sessions; B had 523 and 550 respectively. Cash remains uninvested when fewer orders qualify or execution constraints prevent fills."
+          },
+          {
+            "label": "Screening and constraints",
+            "text": "319 of 1,305 sessions yielded no base candidates. 310 risk-off signal sessions excluded 372 candidate observations. A/B slot blocks 0/0, active-symbol blocks 144/144. See order diagnostics for all constraints."
+          },
+          {
+            "label": "Signal overlap",
+            "text": "Normalized wealth paths are identical. 779 of 782 active selection days had identical ordered picks; symbol-set overlap 100.00%. 1,186 common symbol-and-signal-date entries, 0 A-only, 0 B-only. Matching selections can still differ in timing, sizing or costs."
+          },
+          {
+            "label": "Execution costs",
+            "text": "Slippage plus commission modeled per side: A 5.00 bps, B 5.00 bps. Aggregate modeled costs A $156,588, B $156,588 (equal). Totals also depend on trade frequency and notional."
+          },
+          {
+            "label": "Experiment A end of window",
+            "text": "Last entry 2024-07-04. 128 trailing sessions without fills (128 risk-off, 47 without base candidates; counts may overlap). 0 selected orders, 0 terminal-horizon blocks, 0 ending positions. New orders requiring exits outside the window are rejected."
+          },
+          {
+            "label": "Experiment B end of window",
+            "text": "Last entry 2024-07-04. 128 trailing sessions without fills (128 risk-off, 47 without base candidates; counts may overlap). 0 selected orders, 0 terminal-horizon blocks, 0 ending positions. New orders requiring exits outside the window are rejected."
+          }
+        ]
+      }
+    },
+    {
+      "id": "nonlinear",
+      "config": {
+        "classification": "synthetic",
+        "schemaVersion": 1,
+        "engineVersion": "2.1.0",
+        "marketConfig": {
+          "seed": 86117,
+          "scenario": "mixed",
+          "sessions": 1305,
+          "symbolCount": 96,
+          "driftScale": 1,
+          "volatilityScale": 1,
+          "correlationScale": 1,
+          "startSession": 0,
+          "generator": "multifactor-v2"
+        },
+        "a": {
+          "strategy": "V1",
+          "capital": 1000000,
+          "slots": 10,
+          "maxEntries": 2,
+          "allocation": 0.1,
+          "hold": 5,
+          "slippageBps": 5,
+          "commissionBps": 0,
+          "weights": [
+            0.45,
+            0.2,
+            0.2,
+            0.15
+          ]
+        },
+        "b": {
+          "strategy": "V2a",
+          "capital": 1000000,
+          "slots": 10,
+          "maxEntries": 2,
+          "allocation": 0.1,
+          "hold": 5,
+          "slippageBps": 5,
+          "commissionBps": 0,
+          "weights": [
+            0.45,
+            0.2,
+            0.2,
+            0.15
+          ]
+        }
+      },
+      "summary": [
+        {
+          "strategy": "V1",
+          "totalReturn": 0.9254920924170327,
+          "cagr": 0.13994785702554768,
+          "maxDrawdown": -0.09352674155061125,
+          "drawdownDuration": 231,
+          "trackingError": 0.15532696552332056,
+          "beta": 0.2811995918210489,
+          "correlation": 0.5277786802316536,
+          "volatility": 0.09743143507638098,
+          "sharpe": 1.347474581377426,
+          "sortino": 2.081397225431887,
+          "calmar": 1.4963405621248551,
+          "exposure": 0.36379840150214976,
+          "days": 1305,
+          "benchmarkReturn": 1.1082785606784116,
+          "trade": {
+            "count": 1186,
+            "expectancy": 0.005735396225580273,
+            "profitFactor": 1.356614394809552,
+            "winRate": 0.5480607082630692,
+            "concentration": 0.2810465405101494
+          },
+          "cost": 156587.99957709166,
+          "maxWeight": 0.12228649500439746,
+          "breakEvenBps": 33.59493132723768
+        },
+        {
+          "strategy": "V2a",
+          "totalReturn": 1.0510375550821096,
+          "cagr": 0.1544339998250841,
+          "maxDrawdown": -0.08597510296407618,
+          "drawdownDuration": 214,
+          "trackingError": 0.1542484146833802,
+          "beta": 0.28336251317927813,
+          "correlation": 0.5372197489062398,
+          "volatility": 0.09645543019863448,
+          "sharpe": 1.4866387712763722,
+          "sortino": 2.3259508634535218,
+          "calmar": 1.79626420324978,
+          "exposure": 0.3626736043927864,
+          "days": 1305,
+          "benchmarkReturn": 1.1082785606784116,
+          "trade": {
+            "count": 1182,
+            "expectancy": 0.00628387398919955,
+            "profitFactor": 1.3969260268556982,
+            "winRate": 0.5499153976311336,
+            "concentration": 0.2815610102003488
+          },
+          "cost": 162212.88164354855,
+          "maxWeight": 0.12193680166398166,
+          "breakEvenBps": 36.320904578201656
+        }
+      ],
+      "findings": {
+        "deltas": {
+          "totalReturn": 0.12554546266507693,
+          "sharpe": 0.1391641898989462,
+          "sortino": 0.24455363802163488,
+          "maxDrawdown": 0.00755163858653507,
+          "exposure": -0.0011247971093633624,
+          "cost": 5624.882066456892,
+          "trades": -4
+        },
+        "identicalWealth": false,
+        "trailing": {
+          "a": {
+            "lastEntry": "2024-07-04",
+            "sessions": 128,
+            "riskOff": 128,
+            "noCandidates": 47,
+            "allowedCandidates": 0,
+            "selected": 0,
+            "activeBlocked": 0,
+            "horizonBlocked": 0,
+            "capacityBlocked": 0,
+            "cashBlocked": 0,
+            "endingPositions": 0
+          },
+          "b": {
+            "lastEntry": "2024-07-04",
+            "sessions": 128,
+            "riskOff": 128,
+            "noCandidates": 47,
+            "allowedCandidates": 0,
+            "selected": 0,
+            "activeBlocked": 0,
+            "horizonBlocked": 0,
+            "capacityBlocked": 0,
+            "cashBlocked": 0,
+            "endingPositions": 0
+          }
+        },
+        "messages": [
+          {
+            "label": "Returns",
+            "text": "A 92.55%, B 105.10% (B minus A +12.55 pp). The common SMI returned 110.83%."
+          },
+          {
+            "label": "Risk",
+            "text": "Sharpe A 1.35, B 1.49 (B minus A +0.14). Sortino A 2.08, B 2.33. Maximum drawdown A -9.35%, B -8.60% (B minus A +0.76 pp; closer to zero means a shallower loss)."
+          },
+          {
+            "label": "Activity and capital",
+            "text": "A 1,186 and B 1,182 closed trades; mean invested shares of NAV 36.38% and 36.27% (B minus A -0.11 pp). A had 523 no-signal and 550 no-fill sessions; B had 523 and 550 respectively. Cash remains uninvested when fewer orders qualify or execution constraints prevent fills."
+          },
+          {
+            "label": "Screening and constraints",
+            "text": "319 of 1,305 sessions yielded no base candidates. 310 risk-off signal sessions excluded 372 candidate observations. A/B slot blocks 0/0, active-symbol blocks 144/148. See order diagnostics for all constraints."
+          },
+          {
+            "label": "Signal overlap",
+            "text": "620 of 782 active selection days had identical ordered picks; symbol-set overlap 89.05%. 1,107 common symbol-and-signal-date entries, 79 A-only, 75 B-only. Matching selections can still differ in timing, sizing or costs."
+          },
+          {
+            "label": "Execution costs",
+            "text": "Slippage plus commission modeled per side: A 5.00 bps, B 5.00 bps. Aggregate modeled costs A $156,588, B $162,213 (B minus A +$5,625). Totals also depend on trade frequency and notional."
+          },
+          {
+            "label": "Experiment A end of window",
+            "text": "Last entry 2024-07-04. 128 trailing sessions without fills (128 risk-off, 47 without base candidates; counts may overlap). 0 selected orders, 0 terminal-horizon blocks, 0 ending positions. New orders requiring exits outside the window are rejected."
+          },
+          {
+            "label": "Experiment B end of window",
+            "text": "Last entry 2024-07-04. 128 trailing sessions without fills (128 risk-off, 47 without base candidates; counts may overlap). 0 selected orders, 0 terminal-horizon blocks, 0 ending positions. New orders requiring exits outside the window are rejected."
+          }
+        ]
+      }
+    },
+    {
+      "id": "adaptive",
+      "config": {
+        "classification": "synthetic",
+        "schemaVersion": 1,
+        "engineVersion": "2.1.0",
+        "marketConfig": {
+          "seed": 86117,
+          "scenario": "mixed",
+          "sessions": 1305,
+          "symbolCount": 96,
+          "driftScale": 1,
+          "volatilityScale": 1,
+          "correlationScale": 1,
+          "startSession": 0,
+          "generator": "multifactor-v2"
+        },
+        "a": {
+          "strategy": "V2",
+          "capital": 1000000,
+          "slots": 10,
+          "maxEntries": 2,
+          "allocation": 0.1,
+          "hold": 5,
+          "slippageBps": 5,
+          "commissionBps": 0,
+          "weights": [
+            0.45,
+            0.2,
+            0.2,
+            0.15
+          ]
+        },
+        "b": {
+          "strategy": "V3",
+          "capital": 1000000,
+          "slots": 10,
+          "maxEntries": 2,
+          "allocation": 0.1,
+          "hold": 5,
+          "slippageBps": 5,
+          "commissionBps": 0,
+          "weights": [
+            0.45,
+            0.2,
+            0.2,
+            0.15
+          ]
+        }
+      },
+      "summary": [
+        {
+          "strategy": "V2",
+          "totalReturn": 0.5655051184753517,
+          "cagr": 0.16157720717141855,
+          "maxDrawdown": -0.07993869725500591,
+          "drawdownDuration": 138,
+          "trackingError": 0.14659846812992483,
+          "beta": 0.31675360521777857,
+          "correlation": 0.572187407249171,
+          "volatility": 0.09892864401055863,
+          "sharpe": 1.5116132073203852,
+          "sortino": 2.3721934422124407,
+          "calmar": 2.0212639525008056,
+          "exposure": 0.3686966949444075,
+          "days": 781,
+          "benchmarkReturn": 0.7215000841733439,
+          "trade": {
+            "count": 719,
+            "expectancy": 0.006446515347706133,
+            "profitFactor": 1.4000034849063079,
+            "winRate": 0.5479833101529903,
+            "concentration": 0.2833452240843112
+          },
+          "cost": 85939.63380307106,
+          "maxWeight": 0.11783683491794318,
+          "breakEvenBps": 37.12895699325094
+        },
+        {
+          "strategy": "V3",
+          "totalReturn": 0.5325684228865699,
+          "cagr": 0.15335268370369826,
+          "maxDrawdown": -0.06354935241259374,
+          "drawdownDuration": 138,
+          "trackingError": 0.14757123034186717,
+          "beta": 0.3083933201806873,
+          "correlation": 0.5642755099426942,
+          "volatility": 0.0976680565608085,
+          "sharpe": 1.4595822000986787,
+          "sortino": 2.2724689320132723,
+          "calmar": 2.4131274022755886,
+          "exposure": 0.36652590626817677,
+          "days": 781,
+          "benchmarkReturn": 0.7215000841733439,
+          "trade": {
+            "count": 715,
+            "expectancy": 0.006179577059319164,
+            "profitFactor": 1.3822514287186765,
+            "winRate": 0.5426573426573427,
+            "concentration": 0.2853335689216415
+          },
+          "cost": 85563.76163357677,
+          "maxWeight": 0.11827765387887641,
+          "breakEvenBps": 35.802656291185286
+        }
+      ],
+      "findings": {
+        "deltas": {
+          "totalReturn": -0.03293669558878176,
+          "sharpe": -0.052031007221706504,
+          "sortino": -0.09972451019916839,
+          "maxDrawdown": 0.016389344842412168,
+          "exposure": -0.002170788676230717,
+          "cost": -375.8721694942942,
+          "trades": -4
+        },
+        "identicalWealth": false,
+        "trailing": {
+          "a": {
+            "lastEntry": "2024-07-04",
+            "sessions": 128,
+            "riskOff": 128,
+            "noCandidates": 47,
+            "allowedCandidates": 0,
+            "selected": 0,
+            "activeBlocked": 0,
+            "horizonBlocked": 0,
+            "capacityBlocked": 0,
+            "cashBlocked": 0,
+            "endingPositions": 0
+          },
+          "b": {
+            "lastEntry": "2024-07-04",
+            "sessions": 128,
+            "riskOff": 128,
+            "noCandidates": 47,
+            "allowedCandidates": 0,
+            "selected": 0,
+            "activeBlocked": 0,
+            "horizonBlocked": 0,
+            "capacityBlocked": 0,
+            "cashBlocked": 0,
+            "endingPositions": 0
+          }
+        },
+        "messages": [
+          {
+            "label": "Returns",
+            "text": "A 56.55%, B 53.26% (B minus A -3.29 pp). The common SMI returned 72.15%."
+          },
+          {
+            "label": "Risk",
+            "text": "Sharpe A 1.51, B 1.46 (B minus A -0.05). Sortino A 2.37, B 2.27. Maximum drawdown A -7.99%, B -6.35% (B minus A +1.64 pp; closer to zero means a shallower loss)."
+          },
+          {
+            "label": "Activity and capital",
+            "text": "A 719 and B 715 closed trades; mean invested shares of NAV 36.87% and 36.65% (B minus A -0.22 pp). A had 310 no-signal and 322 no-fill sessions; B had 310 and 324 respectively. Cash remains uninvested when fewer orders qualify or execution constraints prevent fills."
+          },
+          {
+            "label": "Screening and constraints",
+            "text": "187 of 781 sessions yielded no base candidates. 185 risk-off signal sessions excluded 218 candidate observations. A/B slot blocks 0/0, active-symbol blocks 87/91. See order diagnostics for all constraints."
+          },
+          {
+            "label": "Signal overlap",
+            "text": "363 of 471 active selection days had identical ordered picks; symbol-set overlap 85.93%. 658 common symbol-and-signal-date entries, 61 A-only, 57 B-only. Matching selections can still differ in timing, sizing or costs."
+          },
+          {
+            "label": "Execution costs",
+            "text": "Slippage plus commission modeled per side: A 5.00 bps, B 5.00 bps. Aggregate modeled costs A $85,940, B $85,564 (B minus A -$376). Totals also depend on trade frequency and notional."
+          },
+          {
+            "label": "Experiment A end of window",
+            "text": "Last entry 2024-07-04. 128 trailing sessions without fills (128 risk-off, 47 without base candidates; counts may overlap). 0 selected orders, 0 terminal-horizon blocks, 0 ending positions. New orders requiring exits outside the window are rejected."
+          },
+          {
+            "label": "Experiment B end of window",
+            "text": "Last entry 2024-07-04. 128 trailing sessions without fills (128 risk-off, 47 without base candidates; counts may overlap). 0 selected orders, 0 terminal-horizon blocks, 0 ending positions. New orders requiring exits outside the window are rejected."
+          }
+        ]
+      }
+    },
+    {
+      "id": "regime",
+      "config": {
+        "classification": "synthetic",
+        "schemaVersion": 1,
+        "engineVersion": "2.1.0",
+        "marketConfig": {
+          "seed": 86117,
+          "scenario": "mixed",
+          "sessions": 1305,
+          "symbolCount": 96,
+          "driftScale": 1,
+          "volatilityScale": 1,
+          "correlationScale": 1,
+          "startSession": 0,
+          "generator": "multifactor-v2"
+        },
+        "a": {
+          "strategy": "V3",
+          "capital": 1000000,
+          "slots": 10,
+          "maxEntries": 2,
+          "allocation": 0.1,
+          "hold": 5,
+          "slippageBps": 5,
+          "commissionBps": 0,
+          "weights": [
+            0.45,
+            0.2,
+            0.2,
+            0.15
+          ]
+        },
+        "b": {
+          "strategy": "Hybrid",
+          "capital": 1000000,
+          "slots": 10,
+          "maxEntries": 2,
+          "allocation": 0.1,
+          "hold": 5,
+          "slippageBps": 5,
+          "commissionBps": 0,
+          "weights": [
+            0.45,
+            0.2,
+            0.2,
+            0.15
+          ]
+        }
+      },
+      "summary": [
+        {
+          "strategy": "V3",
+          "totalReturn": 0.5325684228865699,
+          "cagr": 0.15335268370369826,
+          "maxDrawdown": -0.06354935241259374,
+          "drawdownDuration": 138,
+          "trackingError": 0.14757123034186717,
+          "beta": 0.3083933201806873,
+          "correlation": 0.5642755099426942,
+          "volatility": 0.0976680565608085,
+          "sharpe": 1.4595822000986787,
+          "sortino": 2.2724689320132723,
+          "calmar": 2.4131274022755886,
+          "exposure": 0.36652590626817677,
+          "days": 781,
+          "benchmarkReturn": 0.7215000841733439,
+          "trade": {
+            "count": 715,
+            "expectancy": 0.006179577059319164,
+            "profitFactor": 1.3822514287186765,
+            "winRate": 0.5426573426573427,
+            "concentration": 0.2853335689216415
+          },
+          "cost": 85563.76163357677,
+          "maxWeight": 0.11827765387887641,
+          "breakEvenBps": 35.802656291185286
+        },
+        {
+          "strategy": "Hybrid",
+          "totalReturn": 0.5446145443803008,
+          "cagr": 0.15637421143116614,
+          "maxDrawdown": -0.08342753797030222,
+          "drawdownDuration": 138,
+          "trackingError": 0.14616590888090802,
+          "beta": 0.31866043195955684,
+          "correlation": 0.5757744850548046,
+          "volatility": 0.09890414893903987,
+          "sharpe": 1.4681086142230546,
+          "sortino": 2.3038848281482576,
+          "calmar": 1.8743716431717163,
+          "exposure": 0.36765555127137567,
+          "days": 781,
+          "benchmarkReturn": 0.7215000841733439,
+          "trade": {
+            "count": 717,
+            "expectancy": 0.006275554527706331,
+            "profitFactor": 1.3881018808146561,
+            "winRate": 0.5439330543933054,
+            "concentration": 0.2805625651411185
+          },
+          "cost": 85023.96682461127,
+          "maxWeight": 0.11783683491794317,
+          "breakEvenBps": 36.279567404505215
+        }
+      ],
+      "findings": {
+        "deltas": {
+          "totalReturn": 0.012046121493730855,
+          "sharpe": 0.008526414124375936,
+          "sortino": 0.0314158961349853,
+          "maxDrawdown": -0.019878185557708483,
+          "exposure": 0.001129645003198898,
+          "cost": -539.7948089654965,
+          "trades": 2
+        },
+        "identicalWealth": false,
+        "trailing": {
+          "a": {
+            "lastEntry": "2024-07-04",
+            "sessions": 128,
+            "riskOff": 128,
+            "noCandidates": 47,
+            "allowedCandidates": 0,
+            "selected": 0,
+            "activeBlocked": 0,
+            "horizonBlocked": 0,
+            "capacityBlocked": 0,
+            "cashBlocked": 0,
+            "endingPositions": 0
+          },
+          "b": {
+            "lastEntry": "2024-07-04",
+            "sessions": 128,
+            "riskOff": 128,
+            "noCandidates": 47,
+            "allowedCandidates": 0,
+            "selected": 0,
+            "activeBlocked": 0,
+            "horizonBlocked": 0,
+            "capacityBlocked": 0,
+            "cashBlocked": 0,
+            "endingPositions": 0
+          }
+        },
+        "messages": [
+          {
+            "label": "Returns",
+            "text": "A 53.26%, B 54.46% (B minus A +1.20 pp). The common SMI returned 72.15%."
+          },
+          {
+            "label": "Risk",
+            "text": "Sharpe A 1.46, B 1.47 (B minus A +0.01). Sortino A 2.27, B 2.30. Maximum drawdown A -6.35%, B -8.34% (B minus A -1.99 pp; closer to zero means a shallower loss)."
+          },
+          {
+            "label": "Activity and capital",
+            "text": "A 715 and B 717 closed trades; mean invested shares of NAV 36.65% and 36.77% (B minus A +0.11 pp). A had 310 no-signal and 324 no-fill sessions; B had 310 and 322 respectively. Cash remains uninvested when fewer orders qualify or execution constraints prevent fills."
+          },
+          {
+            "label": "Screening and constraints",
+            "text": "187 of 781 sessions yielded no base candidates. 185 risk-off signal sessions excluded 218 candidate observations. A/B slot blocks 0/0, active-symbol blocks 91/89. See order diagnostics for all constraints."
+          },
+          {
+            "label": "Signal overlap",
+            "text": "380 of 471 active selection days had identical ordered picks; symbol-set overlap 88.32%. 666 common symbol-and-signal-date entries, 49 A-only, 51 B-only. Matching selections can still differ in timing, sizing or costs."
+          },
+          {
+            "label": "Execution costs",
+            "text": "Slippage plus commission modeled per side: A 5.00 bps, B 5.00 bps. Aggregate modeled costs A $85,564, B $85,024 (B minus A -$540). Totals also depend on trade frequency and notional."
+          },
+          {
+            "label": "Experiment A end of window",
+            "text": "Last entry 2024-07-04. 128 trailing sessions without fills (128 risk-off, 47 without base candidates; counts may overlap). 0 selected orders, 0 terminal-horizon blocks, 0 ending positions. New orders requiring exits outside the window are rejected."
+          },
+          {
+            "label": "Experiment B end of window",
+            "text": "Last entry 2024-07-04. 128 trailing sessions without fills (128 risk-off, 47 without base candidates; counts may overlap). 0 selected orders, 0 terminal-horizon blocks, 0 ending positions. New orders requiring exits outside the window are rejected."
+          }
+        ]
+      }
+    },
+    {
+      "id": "setups",
+      "config": {
+        "classification": "synthetic",
+        "schemaVersion": 1,
+        "engineVersion": "2.1.0",
+        "marketConfig": {
+          "seed": 86117,
+          "scenario": "mixed",
+          "sessions": 1305,
+          "symbolCount": 96,
+          "driftScale": 1,
+          "volatilityScale": 1,
+          "correlationScale": 1,
+          "startSession": 0,
+          "generator": "multifactor-v2"
+        },
+        "a": {
+          "strategy": "V6",
+          "capital": 1000000,
+          "slots": 10,
+          "maxEntries": 2,
+          "allocation": 0.1,
+          "hold": 3,
+          "slippageBps": 5,
+          "commissionBps": 0,
+          "weights": [
+            0.45,
+            0.2,
+            0.2,
+            0.15
+          ]
+        },
+        "b": {
+          "strategy": "V7",
+          "capital": 1000000,
+          "slots": 10,
+          "maxEntries": 2,
+          "allocation": 0.1,
+          "hold": 3,
+          "slippageBps": 5,
+          "commissionBps": 0,
+          "weights": [
+            0.45,
+            0.2,
+            0.2,
+            0.15
+          ]
+        }
+      },
+      "summary": [
+        {
+          "strategy": "V6",
+          "totalReturn": 0.02975452156243996,
+          "cagr": 0.005878895062986,
+          "maxDrawdown": -0.05170069238446484,
+          "drawdownDuration": 602,
+          "trackingError": 0.1794841615947382,
+          "beta": 0.027223598361943786,
+          "correlation": 0.2041209422071512,
+          "volatility": 0.024389012749535442,
+          "sharpe": 0.24433570797622464,
+          "sortino": 0.3506238384619359,
+          "calmar": 0.11371018049948797,
+          "exposure": 0.02661064217696527,
+          "days": 1305,
+          "benchmarkReturn": 1.1082785606784116,
+          "trade": {
+            "count": 277,
+            "expectancy": 0.0011077740829155093,
+            "profitFactor": 1.0967169177073617,
+            "winRate": 0.48736462093862815,
+            "concentration": 0.29138845375737316
+          },
+          "cost": 28720.986024871123,
+          "maxWeight": 0.1072300638530492,
+          "breakEvenBps": 10.535801288157517
+        },
+        {
+          "strategy": "V7",
+          "totalReturn": 0.0225658391117034,
+          "cagr": 0.004471133157877283,
+          "maxDrawdown": -0.015816648893522633,
+          "drawdownDuration": 394,
+          "trackingError": 0.18221814479786624,
+          "beta": 0.005186928840088066,
+          "correlation": 0.09048790364923433,
+          "volatility": 0.01048228634517501,
+          "sharpe": 0.4163162373875074,
+          "sortino": 0.7078852220318345,
+          "calmar": 0.2826852380663478,
+          "exposure": 0.006448479071571998,
+          "days": 1305,
+          "benchmarkReturn": 1.1082785606784116,
+          "trade": {
+            "count": 42,
+            "expectancy": 0.0053915413159596045,
+            "profitFactor": 1.3998241295993628,
+            "winRate": 0.4523809523809524,
+            "concentration": 0.23870518845018707
+          },
+          "cost": 4278.142077234461,
+          "maxWeight": 0.10722934822091419,
+          "breakEvenBps": 31.88518730315531
+        }
+      ],
+      "findings": {
+        "deltas": {
+          "totalReturn": -0.007188682450736561,
+          "sharpe": 0.17198052941128275,
+          "sortino": 0.35726138356989856,
+          "maxDrawdown": 0.03588404349094221,
+          "exposure": -0.02016216310539327,
+          "cost": -24442.843947636662,
+          "trades": -235
+        },
+        "identicalWealth": false,
+        "trailing": {
+          "a": {
+            "lastEntry": "2024-06-25",
+            "sessions": 135,
+            "riskOff": 133,
+            "noCandidates": 47,
+            "allowedCandidates": 4,
+            "selected": 0,
+            "activeBlocked": 0,
+            "horizonBlocked": 0,
+            "capacityBlocked": 0,
+            "cashBlocked": 0,
+            "endingPositions": 0
+          },
+          "b": {
+            "lastEntry": "2024-06-07",
+            "sessions": 147,
+            "riskOff": 133,
+            "noCandidates": 48,
+            "allowedCandidates": 27,
+            "selected": 0,
+            "activeBlocked": 0,
+            "horizonBlocked": 0,
+            "capacityBlocked": 0,
+            "cashBlocked": 0,
+            "endingPositions": 0
+          }
+        },
+        "messages": [
+          {
+            "label": "Returns",
+            "text": "A 2.98%, B 2.26% (B minus A -0.72 pp). The common SMI returned 110.83%."
+          },
+          {
+            "label": "Risk",
+            "text": "Sharpe A 0.24, B 0.42 (B minus A +0.17). Sortino A 0.35, B 0.71. Maximum drawdown A -5.17%, B -1.58% (B minus A +3.59 pp; closer to zero means a shallower loss)."
+          },
+          {
+            "label": "Activity and capital",
+            "text": "A 277 and B 42 closed trades; mean invested shares of NAV 2.66% and 0.64% (B minus A -2.02 pp). A had 1,063 no-signal and 1,064 no-fill sessions; B had 1,266 and 1,266 respectively. Cash remains uninvested when fewer orders qualify or execution constraints prevent fills."
+          },
+          {
+            "label": "Screening and constraints",
+            "text": "319 of 1,305 sessions yielded no base candidates. 310 risk-off signal sessions excluded 372 candidate observations. A/B slot blocks 0/0, active-symbol blocks 3/0. See order diagnostics for all constraints."
+          },
+          {
+            "label": "Signal overlap",
+            "text": "30 of 242 active selection days had identical ordered picks; symbol-set overlap 14.18%. 40 common symbol-and-signal-date entries, 237 A-only, 2 B-only. Matching selections can still differ in timing, sizing or costs."
+          },
+          {
+            "label": "Execution costs",
+            "text": "Slippage plus commission modeled per side: A 5.00 bps, B 5.00 bps. Aggregate modeled costs A $28,721, B $4,278 (B minus A -$24,443). Totals also depend on trade frequency and notional."
+          },
+          {
+            "label": "Experiment A end of window",
+            "text": "Last entry 2024-06-25. 135 trailing sessions without fills (133 risk-off, 47 without base candidates; counts may overlap). 0 selected orders, 0 terminal-horizon blocks, 0 ending positions. New orders requiring exits outside the window are rejected."
+          },
+          {
+            "label": "Experiment B end of window",
+            "text": "Last entry 2024-06-07. 147 trailing sessions without fills (133 risk-off, 48 without base candidates; counts may overlap). 0 selected orders, 0 terminal-horizon blocks, 0 ending positions. New orders requiring exits outside the window are rejected."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cost",
+      "config": {
+        "classification": "synthetic",
+        "schemaVersion": 1,
+        "engineVersion": "2.1.0",
+        "marketConfig": {
+          "seed": 86117,
+          "scenario": "mixed",
+          "sessions": 1305,
+          "symbolCount": 96,
+          "driftScale": 1,
+          "volatilityScale": 1,
+          "correlationScale": 1,
+          "startSession": 0,
+          "generator": "multifactor-v2"
+        },
+        "a": {
+          "strategy": "V1",
+          "capital": 1000000,
+          "slots": 10,
+          "maxEntries": 2,
+          "allocation": 0.1,
+          "hold": 5,
+          "slippageBps": 5,
+          "commissionBps": 0,
+          "weights": [
+            0.45,
+            0.2,
+            0.2,
+            0.15
+          ]
+        },
+        "b": {
+          "strategy": "V1",
+          "capital": 1000000,
+          "slots": 10,
+          "maxEntries": 2,
+          "allocation": 0.1,
+          "hold": 5,
+          "slippageBps": 50,
+          "commissionBps": 0,
+          "weights": [
+            0.45,
+            0.2,
+            0.2,
+            0.15
+          ]
+        }
+      },
+      "summary": [
+        {
+          "strategy": "V1",
+          "totalReturn": 0.9254920924170327,
+          "cagr": 0.13994785702554768,
+          "maxDrawdown": -0.09352674155061125,
+          "drawdownDuration": 231,
+          "trackingError": 0.15532696552332056,
+          "beta": 0.2811995918210489,
+          "correlation": 0.5277786802316536,
+          "volatility": 0.09743143507638098,
+          "sharpe": 1.347474581377426,
+          "sortino": 2.081397225431887,
+          "calmar": 1.4963405621248551,
+          "exposure": 0.36379840150214976,
+          "days": 1305,
+          "benchmarkReturn": 1.1082785606784116,
+          "trade": {
+            "count": 1186,
+            "expectancy": 0.005735396225580273,
+            "profitFactor": 1.356614394809552,
+            "winRate": 0.5480607082630692,
+            "concentration": 0.2810465405101494
+          },
+          "cost": 156587.99957709166,
+          "maxWeight": 0.12228649500439746,
+          "breakEvenBps": 33.59493132723768
+        },
+        {
+          "strategy": "V1",
+          "totalReturn": -0.33808855651797054,
+          "cagr": -0.07918011227714938,
+          "maxDrawdown": -0.4196765612252714,
+          "drawdownDuration": 1300,
+          "trackingError": 0.155782125676284,
+          "beta": 0.2785410265276206,
+          "correlation": 0.523788603120298,
+          "volatility": 0.09724547084323278,
+          "sharpe": -0.770635218280957,
+          "sortino": -1.0501394755621565,
+          "calmar": -0.18866936968311548,
+          "exposure": 0.3632341579840934,
+          "days": 1305,
+          "benchmarkReturn": 1.1082785606784116,
+          "trade": {
+            "count": 1186,
+            "expectancy": -0.0032756949578524788,
+            "profitFactor": 0.8390471758611888,
+            "winRate": 0.4688026981450253,
+            "concentration": 0.2950321059360029
+          },
+          "cost": 906562.7634364684,
+          "maxWeight": 0.12212044121048429,
+          "breakEvenBps": 33.59493132723768
+        }
+      ],
+      "findings": {
+        "deltas": {
+          "totalReturn": -1.2635806489350032,
+          "sharpe": -2.118109799658383,
+          "sortino": -3.1315367009940434,
+          "maxDrawdown": -0.32614981967466017,
+          "exposure": -0.0005642435180563399,
+          "cost": 749974.7638593768,
+          "trades": 0
+        },
+        "identicalWealth": false,
+        "trailing": {
+          "a": {
+            "lastEntry": "2024-07-04",
+            "sessions": 128,
+            "riskOff": 128,
+            "noCandidates": 47,
+            "allowedCandidates": 0,
+            "selected": 0,
+            "activeBlocked": 0,
+            "horizonBlocked": 0,
+            "capacityBlocked": 0,
+            "cashBlocked": 0,
+            "endingPositions": 0
+          },
+          "b": {
+            "lastEntry": "2024-07-04",
+            "sessions": 128,
+            "riskOff": 128,
+            "noCandidates": 47,
+            "allowedCandidates": 0,
+            "selected": 0,
+            "activeBlocked": 0,
+            "horizonBlocked": 0,
+            "capacityBlocked": 0,
+            "cashBlocked": 0,
+            "endingPositions": 0
+          }
+        },
+        "messages": [
+          {
+            "label": "Returns",
+            "text": "A 92.55%, B -33.81% (B minus A -126.36 pp). The common SMI returned 110.83%."
+          },
+          {
+            "label": "Risk",
+            "text": "Sharpe A 1.35, B -0.77 (B minus A -2.12). Sortino A 2.08, B -1.05. Maximum drawdown A -9.35%, B -41.97% (B minus A -32.61 pp; closer to zero means a shallower loss)."
+          },
+          {
+            "label": "Activity and capital",
+            "text": "A 1,186 and B 1,186 closed trades; mean invested shares of NAV 36.38% and 36.32% (B minus A -0.06 pp). A had 523 no-signal and 550 no-fill sessions; B had 523 and 550 respectively. Cash remains uninvested when fewer orders qualify or execution constraints prevent fills."
+          },
+          {
+            "label": "Screening and constraints",
+            "text": "319 of 1,305 sessions yielded no base candidates. 310 risk-off signal sessions excluded 372 candidate observations. A/B slot blocks 0/0, active-symbol blocks 144/144. See order diagnostics for all constraints."
+          },
+          {
+            "label": "Signal overlap",
+            "text": "782 of 782 active selection days had identical ordered picks; symbol-set overlap 100.00%. 1,186 common symbol-and-signal-date entries, 0 A-only, 0 B-only. Matching selections can still differ in timing, sizing or costs."
+          },
+          {
+            "label": "Execution costs",
+            "text": "Slippage plus commission modeled per side: A 5.00 bps, B 50.00 bps. Aggregate modeled costs A $156,588, B $906,563 (B minus A +$749,975). Totals also depend on trade frequency and notional."
+          },
+          {
+            "label": "Experiment A end of window",
+            "text": "Last entry 2024-07-04. 128 trailing sessions without fills (128 risk-off, 47 without base candidates; counts may overlap). 0 selected orders, 0 terminal-horizon blocks, 0 ending positions. New orders requiring exits outside the window are rejected."
+          },
+          {
+            "label": "Experiment B end of window",
+            "text": "Last entry 2024-07-04. 128 trailing sessions without fills (128 risk-off, 47 without base candidates; counts may overlap). 0 selected orders, 0 terminal-horizon blocks, 0 ending positions. New orders requiring exits outside the window are rejected."
+          }
+        ]
+      }
+    },
+    {
+      "id": "scenario",
+      "config": {
+        "classification": "synthetic",
+        "schemaVersion": 1,
+        "engineVersion": "2.1.0",
+        "marketConfig": {
+          "seed": 86117,
+          "scenario": "mixed",
+          "sessions": 1305,
+          "symbolCount": 96,
+          "driftScale": 1,
+          "volatilityScale": 1,
+          "correlationScale": 1,
+          "startSession": 0,
+          "generator": "multifactor-v2"
+        },
+        "a": {
+          "strategy": "V1",
+          "capital": 1000000,
+          "slots": 10,
+          "maxEntries": 2,
+          "allocation": 0.1,
+          "hold": 5,
+          "slippageBps": 5,
+          "commissionBps": 0,
+          "weights": [
+            0.45,
+            0.2,
+            0.2,
+            0.15
+          ]
+        },
+        "b": {
+          "strategy": "V1",
+          "capital": 1000000,
+          "slots": 10,
+          "maxEntries": 2,
+          "allocation": 0.1,
+          "hold": 5,
+          "slippageBps": 5,
+          "commissionBps": 0,
+          "weights": [
+            0.45,
+            0.2,
+            0.2,
+            0.15
+          ]
+        }
+      },
+      "summary": [
+        {
+          "strategy": "V1",
+          "totalReturn": 0.9254920924170327,
+          "cagr": 0.13994785702554768,
+          "maxDrawdown": -0.09352674155061125,
+          "drawdownDuration": 231,
+          "trackingError": 0.15532696552332056,
+          "beta": 0.2811995918210489,
+          "correlation": 0.5277786802316536,
+          "volatility": 0.09743143507638098,
+          "sharpe": 1.347474581377426,
+          "sortino": 2.081397225431887,
+          "calmar": 1.4963405621248551,
+          "exposure": 0.36379840150214976,
+          "days": 1305,
+          "benchmarkReturn": 1.1082785606784116,
+          "trade": {
+            "count": 1186,
+            "expectancy": 0.005735396225580273,
+            "profitFactor": 1.356614394809552,
+            "winRate": 0.5480607082630692,
+            "concentration": 0.2810465405101494
+          },
+          "cost": 156587.99957709166,
+          "maxWeight": 0.12228649500439746,
+          "breakEvenBps": 33.59493132723768
+        },
+        {
+          "strategy": "V1",
+          "totalReturn": 0.9254920924170327,
+          "cagr": 0.13994785702554768,
+          "maxDrawdown": -0.09352674155061125,
+          "drawdownDuration": 231,
+          "trackingError": 0.15532696552332056,
+          "beta": 0.2811995918210489,
+          "correlation": 0.5277786802316536,
+          "volatility": 0.09743143507638098,
+          "sharpe": 1.347474581377426,
+          "sortino": 2.081397225431887,
+          "calmar": 1.4963405621248551,
+          "exposure": 0.36379840150214976,
+          "days": 1305,
+          "benchmarkReturn": 1.1082785606784116,
+          "trade": {
+            "count": 1186,
+            "expectancy": 0.005735396225580273,
+            "profitFactor": 1.356614394809552,
+            "winRate": 0.5480607082630692,
+            "concentration": 0.2810465405101494
+          },
+          "cost": 156587.99957709166,
+          "maxWeight": 0.12228649500439746,
+          "breakEvenBps": 33.59493132723768
+        }
+      ],
+      "findings": {
+        "deltas": {
+          "totalReturn": 0,
+          "sharpe": 0,
+          "sortino": 0,
+          "maxDrawdown": 0,
+          "exposure": 0,
+          "cost": 0,
+          "trades": 0
+        },
+        "identicalWealth": true,
+        "trailing": {
+          "a": {
+            "lastEntry": "2024-07-04",
+            "sessions": 128,
+            "riskOff": 128,
+            "noCandidates": 47,
+            "allowedCandidates": 0,
+            "selected": 0,
+            "activeBlocked": 0,
+            "horizonBlocked": 0,
+            "capacityBlocked": 0,
+            "cashBlocked": 0,
+            "endingPositions": 0
+          },
+          "b": {
+            "lastEntry": "2024-07-04",
+            "sessions": 128,
+            "riskOff": 128,
+            "noCandidates": 47,
+            "allowedCandidates": 0,
+            "selected": 0,
+            "activeBlocked": 0,
+            "horizonBlocked": 0,
+            "capacityBlocked": 0,
+            "cashBlocked": 0,
+            "endingPositions": 0
+          }
+        },
+        "messages": [
+          {
+            "label": "Returns",
+            "text": "A 92.55%, B 92.55% (equal). The common SMI returned 110.83%."
+          },
+          {
+            "label": "Risk",
+            "text": "Sharpe A 1.35, B 1.35 (equal). Sortino A 2.08, B 2.08. Maximum drawdown A -9.35%, B -9.35% (equal; closer to zero means a shallower loss)."
+          },
+          {
+            "label": "Activity and capital",
+            "text": "A 1,186 and B 1,186 closed trades; mean invested shares of NAV 36.38% and 36.38% (equal). A had 523 no-signal and 550 no-fill sessions; B had 523 and 550 respectively. Cash remains uninvested when fewer orders qualify or execution constraints prevent fills."
+          },
+          {
+            "label": "Screening and constraints",
+            "text": "319 of 1,305 sessions yielded no base candidates. 310 risk-off signal sessions excluded 372 candidate observations. A/B slot blocks 0/0, active-symbol blocks 144/144. See order diagnostics for all constraints."
+          },
+          {
+            "label": "Signal overlap",
+            "text": "Normalized wealth paths are identical. 782 of 782 active selection days had identical ordered picks; symbol-set overlap 100.00%. 1,186 common symbol-and-signal-date entries, 0 A-only, 0 B-only. Matching selections can still differ in timing, sizing or costs."
+          },
+          {
+            "label": "Execution costs",
+            "text": "Slippage plus commission modeled per side: A 5.00 bps, B 5.00 bps. Aggregate modeled costs A $156,588, B $156,588 (equal). Totals also depend on trade frequency and notional."
+          },
+          {
+            "label": "Experiment A end of window",
+            "text": "Last entry 2024-07-04. 128 trailing sessions without fills (128 risk-off, 47 without base candidates; counts may overlap). 0 selected orders, 0 terminal-horizon blocks, 0 ending positions. New orders requiring exits outside the window are rejected."
+          },
+          {
+            "label": "Experiment B end of window",
+            "text": "Last entry 2024-07-04. 128 trailing sessions without fills (128 risk-off, 47 without base candidates; counts may overlap). 0 selected orders, 0 terminal-horizon blocks, 0 ending positions. New orders requiring exits outside the window are rejected."
+          }
+        ]
+      }
+    }
+  ],
+  "allModels": {
+    "classification": "synthetic",
+    "engineVersion": "2.1.0",
+    "commonMarket": true,
+    "marketConfig": {
+      "seed": 86117,
+      "scenario": "mixed",
+      "sessions": 1305,
+      "symbolCount": 96,
+      "driftScale": 1,
+      "volatilityScale": 1,
+      "correlationScale": 1,
+      "startSession": 0,
+      "generator": "multifactor-v2"
+    },
+    "start": "2022-01-04",
+    "end": "2024-12-31",
+    "sessions": 781,
+    "models": [
+      {
+        "strategy": "V1",
+        "classification": "Executable",
+        "start": "2022-01-04",
+        "end": "2024-12-31",
+        "sessions": 781,
+        "initialCapital": 1000000,
+        "hold": 5,
+        "totalReturn": 0.5655051184753517,
+        "cagr": 0.16157720717141855,
+        "maxDrawdown": -0.07993869725500591,
+        "drawdownDuration": 138,
+        "trackingError": 0.1465984681299248,
+        "beta": 0.31675360521777857,
+        "correlation": 0.572187407249171,
+        "volatility": 0.09892864401055862,
+        "sharpe": 1.5116132073203854,
+        "sortino": 2.3721934422124407,
+        "calmar": 2.0212639525008056,
+        "exposure": 0.3686966949444075,
+        "days": 781,
+        "benchmarkReturn": 0.7215000841733439,
+        "trade": {
+          "count": 719,
+          "expectancy": 0.006446515347706133,
+          "profitFactor": 1.4000034849063079,
+          "winRate": 0.5479833101529903,
+          "concentration": 0.2833452240843112
+        },
+        "cost": 85939.63380307106,
+        "maxWeight": 0.11783683491794318,
+        "breakEvenBps": 37.12895699325094,
+        "smiReturn": 0.7215000841733439
+      },
+      {
+        "strategy": "V2",
+        "classification": "Executable",
+        "start": "2022-01-04",
+        "end": "2024-12-31",
+        "sessions": 781,
+        "initialCapital": 1000000,
+        "hold": 5,
+        "totalReturn": 0.5655051184753517,
+        "cagr": 0.16157720717141855,
+        "maxDrawdown": -0.07993869725500591,
+        "drawdownDuration": 138,
+        "trackingError": 0.14659846812992483,
+        "beta": 0.31675360521777857,
+        "correlation": 0.572187407249171,
+        "volatility": 0.09892864401055863,
+        "sharpe": 1.5116132073203852,
+        "sortino": 2.3721934422124407,
+        "calmar": 2.0212639525008056,
+        "exposure": 0.3686966949444075,
+        "days": 781,
+        "benchmarkReturn": 0.7215000841733439,
+        "trade": {
+          "count": 719,
+          "expectancy": 0.006446515347706133,
+          "profitFactor": 1.4000034849063079,
+          "winRate": 0.5479833101529903,
+          "concentration": 0.2833452240843112
+        },
+        "cost": 85939.63380307106,
+        "maxWeight": 0.11783683491794318,
+        "breakEvenBps": 37.12895699325094,
+        "smiReturn": 0.7215000841733439
+      },
+      {
+        "strategy": "V2a",
+        "classification": "Exploratory execution",
+        "start": "2022-01-04",
+        "end": "2024-12-31",
+        "sessions": 781,
+        "initialCapital": 1000000,
+        "hold": 5,
+        "totalReturn": 0.6210240901004145,
+        "cagr": 0.17518372193263,
+        "maxDrawdown": -0.062210454337294774,
+        "drawdownDuration": 138,
+        "trackingError": 0.1451589866894165,
+        "beta": 0.3225666323580742,
+        "correlation": 0.584143072165218,
+        "volatility": 0.09868223909488183,
+        "sharpe": 1.6291425054390625,
+        "sortino": 2.5838006551686528,
+        "calmar": 2.8159852519773105,
+        "exposure": 0.36928004320894553,
+        "days": 781,
+        "benchmarkReturn": 0.7215000841733439,
+        "trade": {
+          "count": 720,
+          "expectancy": 0.006917355524412202,
+          "profitFactor": 1.439797093765997,
+          "winRate": 0.5513888888888889,
+          "concentration": 0.2863115976550406
+        },
+        "cost": 87700.49832422458,
+        "maxWeight": 0.11849841709964383,
+        "breakEvenBps": 39.46749740259739,
+        "smiReturn": 0.7215000841733439
+      },
+      {
+        "strategy": "V3",
+        "classification": "Executable walk-forward",
+        "start": "2022-01-04",
+        "end": "2024-12-31",
+        "sessions": 781,
+        "initialCapital": 1000000,
+        "hold": 5,
+        "totalReturn": 0.5325684228865699,
+        "cagr": 0.15335268370369826,
+        "maxDrawdown": -0.06354935241259374,
+        "drawdownDuration": 138,
+        "trackingError": 0.14757123034186717,
+        "beta": 0.3083933201806873,
+        "correlation": 0.5642755099426942,
+        "volatility": 0.0976680565608085,
+        "sharpe": 1.4595822000986787,
+        "sortino": 2.2724689320132723,
+        "calmar": 2.4131274022755886,
+        "exposure": 0.36652590626817677,
+        "days": 781,
+        "benchmarkReturn": 0.7215000841733439,
+        "trade": {
+          "count": 715,
+          "expectancy": 0.006179577059319164,
+          "profitFactor": 1.3822514287186765,
+          "winRate": 0.5426573426573427,
+          "concentration": 0.2853335689216415
+        },
+        "cost": 85563.76163357677,
+        "maxWeight": 0.11827765387887641,
+        "breakEvenBps": 35.802656291185286,
+        "smiReturn": 0.7215000841733439
+      },
+      {
+        "strategy": "Hybrid",
+        "classification": "Executable regime hybrid",
+        "start": "2022-01-04",
+        "end": "2024-12-31",
+        "sessions": 781,
+        "initialCapital": 1000000,
+        "hold": 5,
+        "totalReturn": 0.5446145443803008,
+        "cagr": 0.15637421143116614,
+        "maxDrawdown": -0.08342753797030222,
+        "drawdownDuration": 138,
+        "trackingError": 0.14616590888090802,
+        "beta": 0.31866043195955684,
+        "correlation": 0.5757744850548046,
+        "volatility": 0.09890414893903987,
+        "sharpe": 1.4681086142230546,
+        "sortino": 2.3038848281482576,
+        "calmar": 1.8743716431717163,
+        "exposure": 0.36765555127137567,
+        "days": 781,
+        "benchmarkReturn": 0.7215000841733439,
+        "trade": {
+          "count": 717,
+          "expectancy": 0.006275554527706331,
+          "profitFactor": 1.3881018808146561,
+          "winRate": 0.5439330543933054,
+          "concentration": 0.2805625651411185
+        },
+        "cost": 85023.96682461127,
+        "maxWeight": 0.11783683491794317,
+        "breakEvenBps": 36.279567404505215,
+        "smiReturn": 0.7215000841733439
+      },
+      {
+        "strategy": "V6",
+        "classification": "Retrospective setup execution",
+        "start": "2022-01-04",
+        "end": "2024-12-31",
+        "sessions": 781,
+        "initialCapital": 1000000,
+        "hold": 3,
+        "totalReturn": -0.0014927158626715231,
+        "cagr": -0.0004990719449156078,
+        "maxDrawdown": -0.05170069238446384,
+        "drawdownDuration": 602,
+        "trackingError": 0.1753142601000793,
+        "beta": 0.028177842246452825,
+        "correlation": 0.20573486209614272,
+        "volatility": 0.024475897675267984,
+        "sharpe": -0.007472174046592871,
+        "sortino": -0.010605186492944844,
+        "calmar": -0.009653099830933404,
+        "exposure": 0.026654317449605804,
+        "days": 781,
+        "benchmarkReturn": 0.7215000841733439,
+        "trade": {
+          "count": 166,
+          "expectancy": -0.000041097963515725684,
+          "profitFactor": 0.9966199280604983,
+          "winRate": 0.46987951807228917,
+          "concentration": 0.305326297324851
+        },
+        "cost": 16884.614082210395,
+        "maxWeight": 0.1072300638530492,
+        "breakEvenBps": 4.794506008989647,
+        "smiReturn": 0.7215000841733439
+      },
+      {
+        "strategy": "V7",
+        "classification": "Retrospective setup execution",
+        "start": "2022-01-04",
+        "end": "2024-12-31",
+        "sessions": 781,
+        "initialCapital": 1000000,
+        "hold": 3,
+        "totalReturn": 0.007365208633640874,
+        "cagr": 0.0024552361573193515,
+        "maxDrawdown": -0.015816648893522633,
+        "drawdownDuration": 299,
+        "trackingError": 0.1779429875961385,
+        "beta": 0.006271091234230574,
+        "correlation": 0.09887448647183392,
+        "volatility": 0.011334377251159372,
+        "sharpe": 0.21455409645542456,
+        "sortino": 0.3477846564717579,
+        "calmar": 0.15523112220850022,
+        "exposure": 0.007438633226061511,
+        "days": 781,
+        "benchmarkReturn": 0.7215000841733439,
+        "trade": {
+          "count": 29,
+          "expectancy": 0.0026015155293206073,
+          "profitFactor": 1.1842334052233185,
+          "winRate": 0.41379310344827586,
+          "concentration": 0.3902430820288787
+        },
+        "cost": 2915.277990044774,
+        "maxWeight": 0.10722934822091419,
+        "breakEvenBps": 17.990668233279486,
+        "smiReturn": 0.7215000841733439
+      }
+    ],
+    "assumptions": "Recovered default configuration: $1m, 10 slots, 2 new entries/day, 10% position allocation, 5 bps slippage per side and no commission. Model-specific holding periods and eligibility retained."
+  },
+  "scenarioStudy": {
+    "classification": "synthetic",
+    "engineVersion": "2.1.0",
+    "commonMarket": false,
+    "strategyConfig": {
+      "strategy": "V1",
+      "capital": 1000000,
+      "slots": 10,
+      "maxEntries": 2,
+      "allocation": 0.1,
+      "hold": 5,
+      "slippageBps": 5,
+      "commissionBps": 0,
+      "weights": [
+        0.45,
+        0.2,
+        0.2,
+        0.15
+      ]
+    },
+    "runs": [
+      {
+        "strategy": "V1",
+        "classification": "Executable",
+        "start": "2020-01-01",
+        "end": "2024-12-31",
+        "sessions": 1305,
+        "initialCapital": 1000000,
+        "hold": 5,
+        "totalReturn": 0.9254920924170327,
+        "cagr": 0.13994785702554768,
+        "maxDrawdown": -0.09352674155061125,
+        "drawdownDuration": 231,
+        "trackingError": 0.15532696552332056,
+        "beta": 0.2811995918210489,
+        "correlation": 0.5277786802316536,
+        "volatility": 0.09743143507638098,
+        "sharpe": 1.347474581377426,
+        "sortino": 2.081397225431887,
+        "calmar": 1.4963405621248551,
+        "exposure": 0.36379840150214976,
+        "days": 1305,
+        "benchmarkReturn": 1.1082785606784116,
+        "trade": {
+          "count": 1186,
+          "expectancy": 0.005735396225580273,
+          "profitFactor": 1.356614394809552,
+          "winRate": 0.5480607082630692,
+          "concentration": 0.2810465405101494
+        },
+        "cost": 156587.99957709166,
+        "maxWeight": 0.12228649500439746,
+        "breakEvenBps": 33.59493132723768,
+        "smiReturn": 1.1082785606784116,
+        "marketConfig": {
+          "seed": 86117,
+          "scenario": "mixed",
+          "sessions": 1305,
+          "symbolCount": 96,
+          "driftScale": 1,
+          "volatilityScale": 1,
+          "correlationScale": 1,
+          "startSession": 0,
+          "generator": "multifactor-v2"
+        },
+        "scenario": "mixed"
+      },
+      {
+        "strategy": "V1",
+        "classification": "Executable",
+        "start": "2020-01-01",
+        "end": "2024-12-31",
+        "sessions": 1305,
+        "initialCapital": 1000000,
+        "hold": 5,
+        "totalReturn": 0.732364727054357,
+        "cagr": 0.11611327530403504,
+        "maxDrawdown": -0.12171217272107027,
+        "drawdownDuration": 597,
+        "trackingError": 0.1888574186340766,
+        "beta": 0.30346038466365244,
+        "correlation": 0.616380665191191,
+        "volatility": 0.11663837027525271,
+        "sharpe": 0.9680561392461061,
+        "sortino": 1.5070128106078888,
+        "calmar": 0.9539988705167041,
+        "exposure": 0.28796014693277333,
+        "days": 1305,
+        "benchmarkReturn": 0.5488882453728938,
+        "trade": {
+          "count": 939,
+          "expectancy": 0.006198181077842494,
+          "profitFactor": 1.3516814765263192,
+          "winRate": 0.5346112886048988,
+          "concentration": 0.3079644966949141
+        },
+        "cost": 108850.38492568138,
+        "maxWeight": 0.11978730561001696,
+        "breakEvenBps": 35.89510304657418,
+        "smiReturn": 0.5488882453728938,
+        "marketConfig": {
+          "seed": 86117,
+          "scenario": "stress",
+          "sessions": 1305,
+          "symbolCount": 96,
+          "driftScale": 1,
+          "volatilityScale": 1,
+          "correlationScale": 1,
+          "startSession": 0,
+          "generator": "multifactor-v2"
+        },
+        "scenario": "stress"
+      }
+    ]
+  }
+}

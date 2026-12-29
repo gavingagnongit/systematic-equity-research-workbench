@@ -1,0 +1,54 @@
+name: Publish synthetic workbench to GitHub Pages
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '26.13.0'
+          package-manager-cache: false
+      - uses: actions/configure-pages@v5
+      - name: Build verified workbench
+        run: node showcase/build-portable.mjs
+      - name: Run standalone tests
+        run: node --test
+      - name: Include approved software and scope notices
+        run: |
+          cp LICENSE portable-workbench/LICENSE
+          cp LICENSE-CONTENT.md portable-workbench/LICENSE-CONTENT.md
+      - name: Upload static files
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: portable-workbench
+  deploy:
+    runs-on: ubuntu-latest
+    needs: build
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy approved artifact
+        id: deployment
+        uses: actions/deploy-pages@v4

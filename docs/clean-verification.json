@@ -1,0 +1,71 @@
+{
+  "classification": "synthetic",
+  "engineVersion": "2.1.0",
+  "nodeVersion": "v26.13.0",
+  "sourceFilesMatchingOriginal": 26,
+  "cleanBuild": "Built portable-workbench/ (content version 390c22b89a3a, dependency-free, local HTTP).",
+  "testCount": 59,
+  "failures": 0,
+  "generatedBuildByteIdentical": true,
+  "cli": {
+    "adaptive": [
+      {
+        "model": "V2",
+        "totalReturn": 0.5655051184753517,
+        "maxDrawdown": -0.07993869725500591,
+        "smiReturn": 0.7215000841733439,
+        "trades": 719,
+        "sessions": 781,
+        "endingNav": 1565505.1184753517
+      },
+      {
+        "model": "V3",
+        "totalReturn": 0.5325684228865699,
+        "maxDrawdown": -0.06354935241259374,
+        "smiReturn": 0.7215000841733439,
+        "trades": 715,
+        "sessions": 781,
+        "endingNav": 1532568.42288657
+      }
+    ],
+    "executionStress": [
+      {
+        "model": "V1",
+        "totalReturn": -0.3746433680034419,
+        "maxDrawdown": -0.46254386766768585,
+        "smiReturn": -0.22726948356573073,
+        "trades": 816,
+        "sessions": 1305,
+        "endingNav": 625356.6319965582
+      },
+      {
+        "model": "V2",
+        "totalReturn": -0.3746433680034419,
+        "maxDrawdown": -0.46254386766768585,
+        "smiReturn": -0.22726948356573073,
+        "trades": 816,
+        "sessions": 1305,
+        "endingNav": 625356.6319965582
+      }
+    ]
+  },
+  "static": {
+    "nestedHttpAssetCount": 12,
+    "nestedHttpAssets": [
+      "analytics.mjs",
+      "context.mjs",
+      "execution.mjs",
+      "experiment-config.mjs",
+      "index.html",
+      "market.mjs",
+      "model-notes.mjs",
+      "portable.css",
+      "portable.mjs",
+      "research-communication.mjs",
+      "research-engine.mjs",
+      "strategy.mjs"
+    ],
+    "esmMime": "javascript",
+    "localOnlyImports": true
+  }
+}

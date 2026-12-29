@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Synthetic workbench configuration, schema 1",
+  "type": "object",
+  "required": ["classification", "schemaVersion", "marketConfig", "a", "b"],
+  "properties": {
+    "classification": {"const": "synthetic"},
+    "schemaVersion": {"const": 1},
+    "engineVersion": {"type": "string"},
+    "marketConfig": {"$ref": "#/$defs/market"},
+    "a": {"$ref": "#/$defs/account"},
+    "b": {"$ref": "#/$defs/account"}
+  },
+  "$defs": {
+    "market": {
+      "type": "object",
+      "required": ["seed", "scenario", "sessions", "symbolCount"],
+      "properties": {
+        "seed": {"type": "integer", "minimum": 0, "maximum": 4294967295},
+        "scenario": {"enum": ["mixed", "trend", "stress", "range", "rotation", "execution"]},
+        "sessions": {"type": "integer", "minimum": 260, "maximum": 1400},
+        "symbolCount": {"type": "integer", "minimum": 12, "maximum": 120},
+        "driftScale": {"type": "number", "minimum": -2, "maximum": 3, "default": 1},
+        "volatilityScale": {"type": "number", "minimum": 0.25, "maximum": 3, "default": 1},
+        "correlationScale": {"type": "number", "minimum": 0, "maximum": 2, "default": 1},
+        "startSession": {"type": "integer", "minimum": 0, "default": 0},
+        "generator": {"enum": ["legacy", "multifactor-v2"]}
+      },
+      "allOf": [
+        {"if": {"properties": {"generator": {"const": "legacy"}}}, "then": {"properties": {"scenario": {"enum": ["mixed", "trend", "stress", "range"]}}}}
+      ],
+      "description": "Missing generator on schema-1 import restores legacy. startSession must leave at least 21 sessions. Runtime validation enforces cross-field constraints."
+    },
+    "account": {
+      "type": "object",
+      "required": ["strategy", "capital", "slots", "maxEntries", "allocation", "hold", "slippageBps", "commissionBps", "weights"],
+      "properties": {
+        "strategy": {"enum": ["V1", "V2", "V2a", "V3", "Hybrid", "V6", "V7"]},
+        "capital": {"type": "number", "minimum": 1, "maximum": 1000000000},
+        "slots": {"type": "integer", "minimum": 1, "maximum": 50},
+        "maxEntries": {"type": "integer", "minimum": 1, "maximum": 20},
+        "allocation": {"type": "number", "minimum": 0.001, "maximum": 1},
+        "hold": {"type": "integer", "minimum": 1, "maximum": 60},
+        "slippageBps": {"type": "number", "minimum": 0, "maximum": 500},
+        "commissionBps": {"type": "number", "minimum": 0, "maximum": 500},
+        "weights": {"type": "array", "minItems": 4, "maxItems": 4, "items": {"type": "number", "minimum": 0, "maximum": 1}}
+      },
+      "description": "Runtime enforces sum of weights equal to 1, frozen weights for adaptive/setup rules, and setup hold 3 with internally assigned 2/3-session exits."
+    }
+  }
+}

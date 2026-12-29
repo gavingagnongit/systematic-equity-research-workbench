@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="727.38pt" height="162.864pt" viewBox="0 0 727.38 162.864" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 162.864 
+L 727.38 162.864 
+L 727.38 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 24.984 120.688238 
+L 175.923 120.688238 
+Q 178.434 120.688238 178.434 117.928034 
+L 178.434 22.240953 
+Q 178.434 19.480749 175.923 19.480749 
+L 24.984 19.480749 
+Q 22.473 19.480749 22.473 22.240953 
+L 22.473 117.928034 
+Q 22.473 120.688238 24.984 120.688238 
+z
+" clip-path="url(#p3ddfac5443)" style="fill: #f7fafb; stroke: #b9cbd5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 23.31 24.694468 
+L 177.597 24.694468 
+L 177.597 20.400817 
+L 23.31 20.400817 
+z
+" clip-path="url(#p3ddfac5443)" style="fill: #087e94"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 178.598703 70.084494 
+Q 188.199233 70.084494 196.290417 70.084494 
+" clip-path="url(#p3ddfac5443)" style="fill: none; stroke: #657d8e; stroke-width: 1.35; stroke-linecap: round"/>
+    <path d="M 190.690417 67.284494 
+L 196.290417 70.084494 
+L 190.690417 72.884494 
+z
+" clip-path="url(#p3ddfac5443)" style="fill: #657d8e; stroke: #657d8e; stroke-width: 1.35; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 200.475 120.688238 
+L 351.414 120.688238 
+Q 353.925 120.688238 353.925 117.928034 
+L 353.925 22.240953 
+Q 353.925 19.480749 351.414 19.480749 
+L 200.475 19.480749 
+Q 197.964 19.480749 197.964 22.240953 
+L 197.964 117.928034 
+Q 197.964 120.688238 200.475 120.688238 
+z
+" clip-path="url(#p3ddfac5443)" style="fill: #f7fafb; stroke: #b9cbd5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 198.801 24.694468 
+L 353.088 24.694468 
+L 353.088 20.400817 
+L 198.801 20.400817 
+z
+" clip-path="url(#p3ddfac5443)" style="fill: #087e94"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 354.089703 70.084494 
+Q 363.690233 70.084494 371.781417 70.084494 
+" clip-path="url(#p3ddfac5443)" style="fill: none; stroke: #657d8e; stroke-width: 1.35; stroke-linecap: round"/>
+    <path d="M 366.181417 67.284494 
+L 371.781417 70.084494 
+L 366.181417 72.884494 
+z
+" clip-path="url(#p3ddfac5443)" style="fill: #657d8e; stroke: #657d8e; stroke-width: 1.35; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 375.966 120.688238 
+L 526.905 120.688238 
+Q 529.416 120.688238 529.416 117.928034 
+L 529.416 22.240953 
+Q 529.416 19.480749 526.905 19.480749 
+L 375.966 19.480749 
+Q 373.455 19.480749 373.455 22.240953 
+L 373.455 117.928034 
+Q 373.455 120.688238 375.966 120.688238 
+z
+" clip-path="url(#p3ddfac5443)" style="fill: #f7fafb; stroke: #b9cbd5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 374.292 24.694468 
+L 528.579 24.694468 
+L 528.579 20.400817 
+L 374.292 20.400817 
+z
+" clip-path="url(#p3ddfac5443)" style="fill: #087e94"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 529.580703 70.084494 
+Q 539.181233 70.084494 547.272417 70.084494 
+" clip-path="url(#p3ddfac5443)" style="fill: none; stroke: #657d8e; stroke-width: 1.35; stroke-linecap: round"/>
+    <path d="M 541.672417 67.284494 
+L 547.272417 70.084494 
+L 541.672417 72.884494 
+z
+" clip-path="url(#p3ddfac5443)" style="fill: #657d8e; stroke: #657d8e; stroke-width: 1.35; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 551.457 120.688238 
+L 702.396 120.688238 
+Q 704.907 120.688238 704.907 117.928034 
+L 704.907 22.240953 
+Q 704.907 19.480749 702.396 19.480749 
+L 551.457 19.480749 
+Q 548.946 19.480749 548.946 22.240953 
+L 548.946 117.928034 
+Q 548.946 120.688238 551.457 120.688238 
+z
+" clip-path="url(#p3ddfac5443)" style="fill: #f7fafb; stroke: #b9cbd5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 549.783 24.694468 
+L 704.07 24.694468 
+L 704.07 20.400817 
+L 549.783 20.400817 
+z
+" clip-path="url(#p3ddfac5443)" style="fill: #173348"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 13.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #173348" x="31.68" y="44.538465" transform="rotate(-0 31.68 44.538465)">Prior years</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10.7px; font-family: 'DejaVu Sans'; fill: #657d8e" transform="translate(31.68 66.872193)">2–3 calendar years</text>
+    <text style="font-size: 10.7px; font-family: 'DejaVu Sans'; fill: #657d8e" transform="translate(31.68 81.531193)">Completed 5d labels</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 13.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #173348" x="207.171" y="44.538465" transform="rotate(-0 207.171 44.538465)">Daily rank IC</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10.7px; font-family: 'DejaVu Sans'; fill: #657d8e" transform="translate(207.171 67.908755)">Min. 5 candidates</text>
+    <text style="font-size: 10.7px; font-family: 'DejaVu Sans'; fill: #657d8e" transform="translate(207.171 81.531193)">Spearman correlation</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 13.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #173348" x="382.662" y="44.538465" transform="rotate(-0 382.662 44.538465)">Annual weights</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10.7px; font-family: 'DejaVu Sans'; fill: #657d8e" transform="translate(382.662 66.872193)">Mean IC × sign stability</text>
+    <text style="font-size: 10.7px; font-family: 'DejaVu Sans'; fill: #657d8e" transform="translate(382.662 82.567755)">Normalize absolute sum</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 13.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #173348" x="558.153" y="44.538465" transform="rotate(-0 558.153 44.538465)">Scoring year</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10.7px; font-family: 'DejaVu Sans'; fill: #657d8e" transform="translate(558.153 66.872193)">Frozen fitted weights</text>
+    <text style="font-size: 10.7px; font-family: 'DejaVu Sans'; fill: #657d8e" transform="translate(558.153 81.531193)">Next-open execution</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #657d8e" x="23.31" y="142.046297" transform="rotate(-0 23.31 142.046297)">Inclusive 10-calendar-day buffer. Labels must complete before January 1 of the scoring year.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p3ddfac5443">
+   <rect x="9.36" y="9.36" width="708.66" height="144.144"/>
+  </clipPath>
+ </defs>
+</svg>
