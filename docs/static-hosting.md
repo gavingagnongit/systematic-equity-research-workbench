@@ -20,7 +20,7 @@ Deployment procedure following the owner’s rights clearance and explicit appro
 
 1. Review the exact publication allowlist and approved licenses, and verify the owner-approved repository root and scope.
 2. Create the sanitized repository only under explicit owner authorization. Review the local build and release contents before any external transfer.
-3. Set the Pages source to GitHub Actions and manually dispatch the workflow on `main`. The artifact contains the 12 compiled application files and the approved license and scope notices only. A manual `workflow_dispatch` trigger avoids automatic publishing on push.
+3. Set the Pages source to GitHub Actions and manually dispatch the workflow on `main`. The artifact contains the 12 compiled application files, the approved social preview image, and the approved license and scope notices only. A manual `workflow_dispatch` trigger avoids automatic publishing on push.
 4. Check the deployed project subpath, direct hash URLs, all six pages, mobile and desktop, sample CLI equivalence, local JSON downloads and network requests. Verify that every published figure says synthetic and the hosting origin serves only approved assets.
 
 Local normal-browser saving and configuration re-import were verified by the owner. The expected project site is [Systematic Equity Research Workbench](https://gavingagnongit.github.io/systematic-equity-research-workbench/). See the repository Actions runs for deployment state; hosted-origin execution and saving are verified separately.

@@ -12,7 +12,7 @@ This is the owner-approved source release scope. The exact per-file allowlist an
 | `examples/` | Synthetic verified settings and compact exhibit results |
 | `docs/` | Project methodology, case study, audit scripts and evidence, static plan, rights inventory, diagrams and representative candidate screenshots |
 
-The local `portable-workbench/` is a reproducible generated build for preview, excluded from the proposed source allowlist and ignored in `.gitignore`. The authorized static deployment publishes the 12 generated application assets plus two license notices.
+The local `portable-workbench/` is a reproducible generated build for preview, excluded from the proposed source allowlist and ignored in `.gitignore`. The authorized static deployment publishes the 12 generated application assets, the approved social preview image and two license notices.
 
 | Exclude | Reason |
 |---|---|
@@ -23,4 +23,4 @@ The local `portable-workbench/` is a reproducible generated build for preview, e
 | Owner-only interview preparation, recruiting drafts, editable document builders and QA renders | Private materials and development artifacts outside the candidate |
 | Unrelated projects, Git metadata, installed dependencies, caches, logs | Scope and portability |
 
-The local normal-browser file-save and configuration-reimport check is complete by owner report. The owner confirmed redistribution rights and approved the licenses, public strategy disclosure, personal repository and Pages deployment. The source inventory includes 86 hashed file entries and the manifest itself. The manual Pages workflow publishes only the compiled application and approved notices.
+The local normal-browser file-save and configuration-reimport check is complete by owner report. The owner confirmed redistribution rights and approved the licenses, public strategy disclosure, personal repository and Pages deployment. The source inventory includes 87 hashed file entries and the manifest itself. The manual Pages workflow publishes only the compiled application, approved social preview image and notices.

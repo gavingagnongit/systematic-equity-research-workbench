@@ -21,5 +21,5 @@ The Creative Commons terms do not grant rights to third-party fonts, trademarks,
 | `showcase/`, `src/`, `tests/`, `package.json`, `.gitignore`, `.github/workflows/pages.yml`, `docs/*.mjs`, `docs/experiment.schema.json`, `examples/*-config.json` | MIT software |
 | `README.md`, `docs/user-guide.md`, `docs/static-hosting.md`, `docs/rights-and-dependencies.md`, `docs/publication-scope.md`, `docs/verification.md`, `docs/publication-allowlist.sha256` | MIT associated software documentation and distribution metadata |
 | `docs/methodology.md`, `docs/figures/`, `docs/screenshots/`, `docs/technical-case-study.pdf`, `docs/audit-engine.json`, `docs/audit-market.json`, `docs/clean-verification.json`, `examples/portfolio-exhibits.json` | CC BY-NC-ND 4.0, with the additional recruiting permission above; limited to protectable, owner-cleared content |
-| `portable-workbench/` as deployed | MIT site software, including integrated explanatory text; notice included in deployment |
+| `portable-workbench/` as deployed | MIT site software, including integrated explanatory text; `social-preview.jpg` is licensed as research content under CC BY-NC-ND 4.0 with the additional recruiting permission above |
 | Separate LinkedIn presentation PDF when approved | Same research content terms and recruiting permission, with equivalent notice at distribution |
